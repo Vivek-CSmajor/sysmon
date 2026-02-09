@@ -1,0 +1,13 @@
+#compiled binaries
+
+sysmon 
+cpu_test1
+
+#object files
+*.o
+build/
+
+# editor junk
+*.swp
+*.swo
+*~
